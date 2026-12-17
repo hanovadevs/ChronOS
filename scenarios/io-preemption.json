@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "I/O and preemption",
+  "configuration": {
+    "policy": { "algorithm": "SRTF", "quantum": 3, "overhead": 1, "cores": 1 },
+    "processes": [
+      { "name": "Compiler", "arrival": 0, "bursts": [5, 3, 2], "priority": 4, "memory": 160 },
+      { "name": "Input service", "arrival": 2, "bursts": [2], "priority": 0, "memory": 32, "references": [0, 320] }
+    ]
+  }
+}
